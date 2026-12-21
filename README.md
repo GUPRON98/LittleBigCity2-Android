@@ -2,7 +2,7 @@
 
 Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-**[Unduh LittleBigCity2-v1.0.0.apk](LittleBigCity2-v1.0.0.apk)** · Android 5.0 ke atas
+**[Unduh LittleBigCity2-v1.0.0.apk](../../releases)** · Android 5.0 ke atas
 
 Little Big City 2 (Gameloft) — game Java ME yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake.
 
